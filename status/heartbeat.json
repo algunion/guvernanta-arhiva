@@ -1,8 +1,14 @@
 {
-  "checked_at": "2026-12-05T00:34:51Z",
+  "checked_at": "2026-12-05T23:41:30Z",
   "targets": 15,
   "new_versions": 0,
   "witnessed": 0,
   "unconfirmed": [],
-  "errors": []
+  "errors": [
+    "https://guvernanta.gov.ro/politic.html: ReadError: [Errno 104] Connection reset by peer",
+    "https://guvernanta.gov.ro/top-companii.html: ReadError: [Errno 104] Connection reset by peer",
+    "https://guvernanta.gov.ro/cv-uri.html: ReadError: [Errno 104] Connection reset by peer",
+    "https://guvernanta.gov.ro/venituri.html: ReadError: [Errno 104] Connection reset by peer",
+    "https://guvernanta.gov.ro/politic.js: ReadError: [Errno 104] Connection reset by peer"
+  ]
 }
