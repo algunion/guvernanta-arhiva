@@ -1,10 +1,8 @@
 {
-  "checked_at": "2026-12-09T20:17:11Z",
+  "checked_at": "2026-12-10T19:41:11Z",
   "targets": 15,
   "new_versions": 0,
   "witnessed": 0,
   "unconfirmed": [],
-  "errors": [
-    "https://guvernanta.gov.ro/people-data.js: ReadError: [Errno 104] Connection reset by peer"
-  ]
+  "errors": []
 }
